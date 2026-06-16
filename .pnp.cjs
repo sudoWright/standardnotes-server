@@ -7030,7 +7030,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@standardnotes/utils", "npm:1.17.5"],\
           ["@standardnotes/common", "workspace:packages/common"],\
-          ["dompurify", "npm:2.4.5"],\
+          ["dompurify", "npm:2.5.9"],\
           ["lodash", "npm:4.17.21"],\
           ["reflect-metadata", "npm:0.1.13"]\
         ],\
@@ -10077,10 +10077,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["dompurify", [\
-      ["npm:2.4.5", {\
-        "packageLocation": "./.yarn/cache/dompurify-npm-2.4.5-ce1b7c62a7-d764c2ff12.zip/node_modules/dompurify/",\
+      ["npm:2.5.9", {\
+        "packageLocation": "./.yarn/cache/dompurify-npm-2.5.9-9f526de52a-c7369367f9.zip/node_modules/dompurify/",\
         "packageDependencies": [\
-          ["dompurify", "npm:2.4.5"]\
+          ["dompurify", "npm:2.5.9"]\
         ],\
         "linkType": "HARD"\
       }]\
